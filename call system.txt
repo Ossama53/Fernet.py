@@ -1,0 +1,23 @@
+/*
+1- File System
+open()
+
+close()
+
+read()
+
+write()
+
+seek()
+2- Process Control
+fork()
+
+exec()
+
+wait()
+
+exit()
+
+kill()
+
+*/
